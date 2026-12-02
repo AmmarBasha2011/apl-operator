@@ -42,6 +42,7 @@
 | `أي_من_الكل` | `_apl_operator_any` | دالة |
 | `مقلوب_القيمة` | `_apl_operator_invert` | دالة |
 | `قوة_مركبة` | `_apl_operator_pow` | دالة |
+| `عامل_جمع` | `operator.add` | دالة |
 
 ## الملفات
 
