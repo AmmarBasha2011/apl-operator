@@ -24,6 +24,7 @@ OPERATOR_FUNCS = {
     "أي_من_الكل": "_apl_operator_any",
     "مقلوب_القيمة": "_apl_operator_invert",
     "قوة_مركبة": "_apl_operator_pow",
+    "عامل_جمع": "operator.add",
 }
 
 OPERATOR_PATTERN = r"(?<![\w.\u0600-\u06FF])(" + "|".join(sorted(OPERATOR_FUNCS.keys(), key=len, reverse=True)) + r")\s*\("
